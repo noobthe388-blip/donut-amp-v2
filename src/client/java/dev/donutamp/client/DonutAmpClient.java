@@ -46,7 +46,7 @@ public final class DonutAmpClient implements ClientModInitializer {
         );
         toggleKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.donutamp.toggle",
-                InputConstants.Type.KEYSYM,
+                InputConstants.Type.KEYBOARD,
                 InputConstants.KEY_Z,
                 category
         ));
